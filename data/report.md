@@ -2,24 +2,21 @@
 
 ## Morning trade confirmation (today)
 
-**Checked at:** 16:01 IST  
-**Decision:** 🟢 **TRADE CE**  
-**Instrument:** NIFTY 25950 CE  
+**Checked at:** 23:00 IST  
+**Decision:** ⚪ **SKIP**  
 
-Nifty **25972** is above yesterday's high **25909** — breakout confirmed. CE setup is active.
+Nifty **25893** is between yesterday's low **25566** and high **25909** — no breakout yet. **Do not trade.** Wait or skip today.
 
 ### Live context
 
-- Nifty now: **25971.55**
-- Day open: 25765.95 (gap +0.62%)
-- Move from open: +0.80%
+- Nifty now: **25893.25**
+- Day open: 26031.7 (gap +1.66%)
+- Move from open: -0.53%
 - PE trigger (below): **25565.9**
 - CE trigger (above): **25909.15**
 - Regime: BULLISH | Bias: CE
 
-### Exit reminder
-
-- Book half at +50% premium, rest at +80–100%. Cut at -40%. Week-1 options: exit today or tomorrow.
+_No trade today unless levels break later — but prefer to skip choppy days._
 
 ## Nifty trade tracker (review)
 
@@ -49,10 +46,6 @@ Nifty **25972** is above yesterday's high **25909** — breakout confirmed. CE s
 | 2026-11-04 | 12:26 IST | TRADE CE | NIFTY 23950 CE | 23960.6 | 23810.85 | -0.62 | loser |
 | 2026-11-03 | 12:14 IST | TRADE CE | NIFTY 23800 CE | 23810.85 | 23440.8 | -1.55 | loser |
 | 2026-11-02 | 12:47 IST | TRADE CE | NIFTY 23450 CE | 23440.8 | 23053.1 | -1.65 | loser |
-
-**Scan date:** 2026-11-27  
-**Symbols scanned:** 2934  
-**Trading days in history:** 58
 
 ## Nifty daily plan (tomorrow)
 
