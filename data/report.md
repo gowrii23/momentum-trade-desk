@@ -1,31 +1,54 @@
 # EOD Momentum Scan Report
 
-## Morning trade confirmation (today)
+**Scan date:** 2026-12-02  
+**Symbols scanned:** 2946  
+**Trading days in history:** 59  
 
-**Checked at:** 23:00 IST  
-**Decision:** ⚪ **SKIP**  
+## Nifty daily plan (tomorrow)
 
-Nifty **25893** is between yesterday's low **25566** and high **25909** — no breakout yet. **Do not trade.** Wait or skip today.
+**Spot:** 25670.0 (-0.86% today)  
+**Regime:** BULLISH  
+**Bias:** CE — Nifty above 200-day average — favour calls on strength.  
+**Today's signal:** SKIP  
 
-### Live context
+_No clean directional setup today — only trade if tomorrow's open confirms._
 
-- Nifty now: **25893.25**
-- Day open: 26031.7 (gap +1.66%)
-- Move from open: -0.53%
-- PE trigger (below): **25565.9**
-- CE trigger (above): **25909.15**
-- Regime: BULLISH | Bias: CE
+### Key levels
 
-_No trade today unless levels break later — but prefer to skip choppy days._
+- Yesterday's high: **26077.15** (CE trigger above this)
+- Yesterday's low: **25864.35** (PE trigger below this)
+- 50-day average: 23822.31
+- 200-day average: 24006.32
+
+### Tomorrow's plan
+
+**Bias: CE** — Nifty breaks above **26077** (yesterday's high) in the first 30–60 min. Strike: **NIFTY 25650 CE** (ATM) or **25700 CE** (slightly OTM). Book half at +50% premium, rest at +80–100%. Cut at -40%.
+
+### Exit rules (weeklies)
+
+- Book **half** at **+50%** on premium
+- Book **rest** at **+80–100%** or trail
+- **Exit** if premium is down **40%**
+- Week-1 options: treat as **today/tomorrow** trade, not hold till expiry
+
+⚠️ Do **not** chase options already up 80–100%. Enter only on tomorrow's trigger, or book profits if you are already in.
+
+## Stock momentum candidates
+
+_No names passed Trend Template + Volume Confirmation today._
+
+## Track record
+
+_Track record builds as predictions close. Check back after a few weeks._
 
 ## Nifty trade tracker (review)
 
 **Last 30 days** — use this to review and tune the setup.
 
-- **Trade signals:** 15
-- **Closed:** 12 | **Wins:** 0
+- **Trade signals:** 14
+- **Closed:** 11 | **Wins:** 0
 - **Win rate (direction correct by EOD):** 0.0%
-- **Avg Nifty move from signal:** -0.81%
+- **Avg Nifty move from signal:** -0.73%
 
 ### Recent Nifty signals
 
@@ -45,41 +68,7 @@ _No trade today unless levels break later — but prefer to skip choppy days._
 | 2026-11-05 | 12:40 IST | TRADE CE | NIFTY 24550 CE | 24536.6 | 23960.6 | -2.35 | loser |
 | 2026-11-04 | 12:26 IST | TRADE CE | NIFTY 23950 CE | 23960.6 | 23810.85 | -0.62 | loser |
 | 2026-11-03 | 12:14 IST | TRADE CE | NIFTY 23800 CE | 23810.85 | 23440.8 | -1.55 | loser |
-| 2026-11-02 | 12:47 IST | TRADE CE | NIFTY 23450 CE | 23440.8 | 23053.1 | -1.65 | loser |
 
-## Nifty daily plan (tomorrow)
 
-**Spot:** 25884.5 (+0.25% today)  
-**Regime:** BULLISH  
-**Bias:** CE — Nifty above 200-day average — favour calls on strength.  
-**Today's signal:** CE WATCH  
-
-_Up day with bullish bias — wait for a clean break above yesterday's high tomorrow._
-
-### Key levels
-
-- Yesterday's high: **25951.65** (CE trigger above this)
-- Yesterday's low: **25619.0** (PE trigger below this)
-- 50-day average: 23615.99
-- 200-day average: 24003.92
-
-### Tomorrow's plan
-
-**Bias: CE** — Nifty breaks above **25952** (yesterday's high) in the first 30–60 min. Strike: **NIFTY 25900 CE** (ATM) or **25950 CE** (slightly OTM). Book half at +50% premium, rest at +80–100%. Cut at -40%.
-
-### Exit rules (weeklies)
-
-- Book **half** at **+50%** on premium
-- Book **rest** at **+80–100%** or trail
-- **Exit** if premium is down **40%**
-- Week-1 options: treat as **today/tomorrow** trade, not hold till expiry
-
-⚠️ Do **not** chase options already up 80–100%. Enter only on tomorrow's trigger, or book profits if you are already in.
-
-## Stock momentum candidates
-
-_No names passed Trend Template + Volume Confirmation today._
-
-## Track record
-
-_Track record builds as predictions close. Check back after a few weeks._
+---
+_Technical rules only. Verify fundamentals and news catalysts by hand before trading._
