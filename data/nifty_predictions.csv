@@ -42,3 +42,4 @@ prediction_id,signal_date,signal_time_ist,action,instrument,nifty_at_signal,prev
 2026-11-20_TRADE_CE,2026-11-20,13:29 IST,TRADE CE,NIFTY 25800 CE,25800.6,25514.3,25104.8,BULLISH,CE,closed,25514.3,-1.11,loser,2026-11-20,Nifty 25801 is above yesterday's high 25514 — breakout confirmed. CE setup is active.
 2026-11-27_TRADE_PE,2026-11-27,14:12 IST,TRADE PE,NIFTY 25600 PE,25607.2,25974.95,25733.5,BULLISH,CE,closed,25884.5,1.08,loser,2026-11-27,Nifty 25607 is below yesterday's low 25734 — breakdown confirmed. PE setup is active.
 2026-11-30_TRADE_CE,2026-11-30,16:01 IST,TRADE CE,NIFTY 25950 CE,25971.55,25909.15,25565.9,BULLISH,CE,open,,,pending,,Nifty 25972 is above yesterday's high 25909 — breakout confirmed. CE setup is active.
+2026-12-07_TRADE_CE,2026-12-07,16:01 IST,TRADE CE,NIFTY 25850 CE,25845.65,25802.65,25457.15,BULLISH,CE,open,,,pending,,Nifty 25846 is above yesterday's high 25803 — breakout confirmed. CE setup is active.
