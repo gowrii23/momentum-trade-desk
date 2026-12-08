@@ -2,19 +2,19 @@
 
 ## Morning trade confirmation (today)
 
-**Checked at:** 16:01 IST  
+**Checked at:** 15:49 IST  
 **Decision:** 🟢 **TRADE CE**  
-**Instrument:** NIFTY 25850 CE  
+**Instrument:** NIFTY 25950 CE  
 
-Nifty **25846** is above yesterday's high **25803** — breakout confirmed. CE setup is active.
+Nifty **25932** is above yesterday's high **25921** — breakout confirmed. CE setup is active.
 
 ### Live context
 
-- Nifty now: **25845.65**
-- Day open: 25726.9 (gap +0.11%)
-- Move from open: +0.46%
-- PE trigger (below): **25457.15**
-- CE trigger (above): **25802.65**
+- Nifty now: **25932.25**
+- Day open: 25883.3 (gap -0.15%)
+- Move from open: +0.19%
+- PE trigger (below): **25677.0**
+- CE trigger (above): **25921.2**
 - Regime: BULLISH | Bias: CE
 
 ### Exit reminder
@@ -25,7 +25,7 @@ Nifty **25846** is above yesterday's high **25803** — breakout confirmed. CE s
 
 **Last 30 days** — use this to review and tune the setup.
 
-- **Trade signals:** 11
+- **Trade signals:** 12
 - **Closed:** 7 | **Wins:** 0
 - **Win rate (direction correct by EOD):** 0.0%
 - **Avg Nifty move from signal:** -0.22%
@@ -34,6 +34,7 @@ Nifty **25846** is above yesterday's high **25803** — breakout confirmed. CE s
 
 | Date | Time | Action | Instrument | Nifty @ signal | EOD | Move % | Outcome |
 |------|------|--------|------------|---------------:|----:|-------:|---------|
+| 2026-12-08 | 15:49 IST | TRADE CE | NIFTY 25950 CE | 25932.25 | — | — | pending |
 | 2026-12-07 | 16:01 IST | TRADE CE | NIFTY 25850 CE | 25845.65 | — | — | pending |
 | 2026-11-30 | 16:01 IST | TRADE CE | NIFTY 25950 CE | 25971.55 | — | — | pending |
 | 2026-11-27 | 14:12 IST | TRADE PE | NIFTY 25600 PE | 25607.2 | 25884.5 | 1.08 | loser |
@@ -45,10 +46,6 @@ Nifty **25846** is above yesterday's high **25803** — breakout confirmed. CE s
 | 2026-11-11 | 12:04 IST | TRADE CE | NIFTY 25250 CE | 25255.05 | — | — | pending |
 | 2026-11-10 | 12:54 IST | TRADE CE | NIFTY 25050 CE | 25044.65 | — | — | pending |
 | 2026-11-09 | 13:15 IST | TRADE CE | NIFTY 25050 CE | 25044.65 | 25030.35 | -0.06 | flat |
-
-**Scan date:** 2026-12-04  
-**Symbols scanned:** 2948  
-**Trading days in history:** 61  
 
 ## Nifty daily plan (tomorrow)
 
