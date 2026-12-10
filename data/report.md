@@ -2,21 +2,24 @@
 
 ## Morning trade confirmation (today)
 
-**Checked at:** 18:17 IST  
-**Decision:** ⚪ **SKIP**  
+**Checked at:** 20:02 IST  
+**Decision:** 🔴 **TRADE PE**  
+**Instrument:** NIFTY 25700 PE  
 
-Nifty **25912** is between yesterday's low **25874** and high **26142** — no breakout yet. **Do not trade.** Wait or skip today.
+Nifty **25722** is below yesterday's low **25874** — breakdown confirmed. PE setup is active.
 
 ### Live context
 
-- Nifty now: **25911.65**
-- Day open: 25923.5 (gap -0.05%)
-- Move from open: -0.05%
+- Nifty now: **25722.45**
+- Day open: 25899.8 (gap -0.14%)
+- Move from open: -0.68%
 - PE trigger (below): **25873.95**
 - CE trigger (above): **26142.05**
 - Regime: BULLISH | Bias: CE
 
-_No trade today unless levels break later — but prefer to skip choppy days._
+### Exit reminder
+
+- Book half at +50% premium, rest at +80–100%. Cut at -40%. Week-1 options: exit today or tomorrow.
 
 ## Nifty trade tracker (review)
 
@@ -31,6 +34,7 @@ _No trade today unless levels break later — but prefer to skip choppy days._
 
 | Date | Time | Action | Instrument | Nifty @ signal | EOD | Move % | Outcome |
 |------|------|--------|------------|---------------:|----:|-------:|---------|
+| 2026-12-10 | 20:02 IST | TRADE PE | NIFTY 25700 PE | 25722.45 | — | — | pending |
 | 2026-12-08 | 15:49 IST | TRADE CE | NIFTY 25950 CE | 25932.25 | — | — | pending |
 | 2026-12-07 | 16:01 IST | TRADE CE | NIFTY 25850 CE | 25845.65 | — | — | pending |
 | 2026-11-30 | 16:01 IST | TRADE CE | NIFTY 25950 CE | 25971.55 | — | — | pending |
@@ -41,7 +45,6 @@ _No trade today unless levels break later — but prefer to skip choppy days._
 | 2026-11-17 | 13:45 IST | TRADE CE | NIFTY 25400 CE | 25387.4 | 25291.1 | -0.38 | loser |
 | 2026-11-16 | 13:04 IST | TRADE CE | NIFTY 25300 CE | 25291.1 | 25144.3 | -0.58 | loser |
 | 2026-11-11 | 12:04 IST | TRADE CE | NIFTY 25250 CE | 25255.05 | — | — | pending |
-| 2026-11-10 | 12:54 IST | TRADE CE | NIFTY 25050 CE | 25044.65 | — | — | pending |
 
 ## Nifty daily plan (tomorrow)
 
