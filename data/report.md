@@ -2,18 +2,18 @@
 
 ## Morning trade confirmation (today)
 
-**Checked at:** 21:17 IST  
+**Checked at:** 21:27 IST  
 **Decision:** ⚪ **SKIP**  
 
-Nifty **25943** is between yesterday's low **25840** and high **26042** — no breakout yet. **Do not trade.** Wait or skip today.
+Nifty **25886** is between yesterday's low **25704** and high **26008** — no breakout yet. **Do not trade.** Wait or skip today.
 
 ### Live context
 
-- Nifty now: **25942.55**
-- Day open: 25590.35 (gap -1.44%)
-- Move from open: +1.38%
-- PE trigger (below): **25840.2**
-- CE trigger (above): **26041.85**
+- Nifty now: **25885.85**
+- Day open: 25989.15 (gap +1.05%)
+- Move from open: -0.40%
+- PE trigger (below): **25704.4**
+- CE trigger (above): **26008.25**
 - Regime: BULLISH | Bias: CE
 
 _No trade today unless levels break later — but prefer to skip choppy days._
