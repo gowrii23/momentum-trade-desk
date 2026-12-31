@@ -1,5 +1,46 @@
 # EOD Momentum Scan Report
 
+## Morning trade confirmation (today)
+
+**Checked at:** 12:38 IST  
+**Decision:** ⚪ **SKIP**  
+
+Nifty **25259** is between yesterday's low **25027** and high **25496** — no breakout yet. **Do not trade.** Wait or skip today.
+
+### Live context
+
+- Nifty now: **25258.85**
+- Day open: 25111.85 (gap +0.13%)
+- Move from open: +0.59%
+- PE trigger (below): **25027.25**
+- CE trigger (above): **25496.3**
+- Regime: BULLISH | Bias: CE
+
+_No trade today unless levels break later — but prefer to skip choppy days._
+
+## Nifty trade tracker (review)
+
+**Last 30 days** — use this to review and tune the setup.
+
+- **Trade signals:** 9
+- **Closed:** 5 | **Wins:** 0
+- **Win rate (direction correct by EOD):** 0.0%
+- **Avg Nifty move from signal:** +0.51%
+
+### Recent Nifty signals
+
+| Date | Time | Action | Instrument | Nifty @ signal | EOD | Move % | Outcome |
+|------|------|--------|------------|---------------:|----:|-------:|---------|
+| 2026-12-25 | 11:44 IST | TRADE PE | NIFTY 25250 PE | 25263.65 | — | — | pending |
+| 2026-12-24 | 11:52 IST | TRADE PE | NIFTY 25250 PE | 25263.35 | 25526.0 | 1.04 | loser |
+| 2026-12-23 | 11:45 IST | TRADE PE | NIFTY 25450 PE | 25459.95 | 25562.55 | 0.4 | loser |
+| 2026-12-22 | 11:59 IST | TRADE PE | NIFTY 25450 PE | 25446.15 | 25562.55 | 0.46 | loser |
+| 2026-12-18 | 10:45 IST | TRADE CE | NIFTY 25800 CE | 25809.05 | 25728.55 | -0.31 | loser |
+| 2026-12-16 | 15:34 IST | TRADE PE | NIFTY 25650 PE | 25651.25 | 25900.6 | 0.97 | loser |
+| 2026-12-10 | 20:02 IST | TRADE PE | NIFTY 25700 PE | 25722.45 | — | — | pending |
+| 2026-12-08 | 15:49 IST | TRADE CE | NIFTY 25950 CE | 25932.25 | — | — | pending |
+| 2026-12-07 | 16:01 IST | TRADE CE | NIFTY 25850 CE | 25845.65 | — | — | pending |
+
 **Scan date:** 2026-12-30  
 **Symbols scanned:** 3001  
 **Trading days in history:** 71  
@@ -40,30 +81,3 @@ _No names passed Trend Template + Volume Confirmation today._
 ## Track record
 
 _Track record builds as predictions close. Check back after a few weeks._
-
-## Nifty trade tracker (review)
-
-**Last 30 days** — use this to review and tune the setup.
-
-- **Trade signals:** 9
-- **Closed:** 5 | **Wins:** 0
-- **Win rate (direction correct by EOD):** 0.0%
-- **Avg Nifty move from signal:** +0.51%
-
-### Recent Nifty signals
-
-| Date | Time | Action | Instrument | Nifty @ signal | EOD | Move % | Outcome |
-|------|------|--------|------------|---------------:|----:|-------:|---------|
-| 2026-12-25 | 11:44 IST | TRADE PE | NIFTY 25250 PE | 25263.65 | — | — | pending |
-| 2026-12-24 | 11:52 IST | TRADE PE | NIFTY 25250 PE | 25263.35 | 25526.0 | 1.04 | loser |
-| 2026-12-23 | 11:45 IST | TRADE PE | NIFTY 25450 PE | 25459.95 | 25562.55 | 0.4 | loser |
-| 2026-12-22 | 11:59 IST | TRADE PE | NIFTY 25450 PE | 25446.15 | 25562.55 | 0.46 | loser |
-| 2026-12-18 | 10:45 IST | TRADE CE | NIFTY 25800 CE | 25809.05 | 25728.55 | -0.31 | loser |
-| 2026-12-16 | 15:34 IST | TRADE PE | NIFTY 25650 PE | 25651.25 | 25900.6 | 0.97 | loser |
-| 2026-12-10 | 20:02 IST | TRADE PE | NIFTY 25700 PE | 25722.45 | — | — | pending |
-| 2026-12-08 | 15:49 IST | TRADE CE | NIFTY 25950 CE | 25932.25 | — | — | pending |
-| 2026-12-07 | 16:01 IST | TRADE CE | NIFTY 25850 CE | 25845.65 | — | — | pending |
-
-
----
-_Technical rules only. Verify fundamentals and news catalysts by hand before trading._
